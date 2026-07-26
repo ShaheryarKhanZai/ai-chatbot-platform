@@ -27,7 +27,7 @@ export default function LandingPage() {
 
       <section className="max-w-5xl mx-auto px-6 pt-16 pb-20">
         <div className="max-w-2xl">
-          <div className="text-xs font-mono text-signal mb-4">retrieval-augmented · not a wrapper</div>
+          <div className="text-xs font-mono text-signal mb-4">Retrieval Augmented Generation</div>
           <h1 className="font-display text-4xl md:text-5xl text-ink-100 leading-tight">
             A support chatbot that only says what your docs actually say.
           </h1>
@@ -40,7 +40,7 @@ export default function LandingPage() {
             <Link href="/register">
               <Button>Deploy your assistant</Button>
             </Link>
-            <a href="https://github.com" target="_blank" rel="noreferrer">
+            <a href="https://github.com/ShaheryarKhanZai/ai-chatbot-platform" target="_blank" rel="noreferrer">
               <Button variant="secondary">View source</Button>
             </a>
           </div>
